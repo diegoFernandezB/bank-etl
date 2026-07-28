@@ -120,12 +120,24 @@ Contraseña: admin
 
 8. Activar y disparar el DAG bank_etl_dag
 
-## Proximos pasos
+## Dashboard en Power BI
 
-- Dashboard en Power BI conectado a las tablas resultantes
-- Tests unitarios para la funcion de calculo de risk_score
+9. Dashboard interactivo en Power BI que conecta directamente a BigQuery y visualiza:
+
+- Total de clientes (1000) y clientes VIP (408, balance >= $3,000,000)
+- Riesgo promedio de morosidad por ciudad
+- Top 10 clientes por cantidad de transacciones
+- Canales de pago mas utilizados
+
+**Como usarlo:**
+1. Abrir Power BI Desktop
+2. Conectar a BigQuery, proyecto banking-etl, dataset bank_analytics_processed
+3. Cargar las 8 tablas y configurar las relaciones entre holders, banks y transactions
+
+## Próximos pasos
+- Tests unitarios para la función de calculo de risk_score
 - Alertas por Slack en caso de falla del pipeline
 
 ## Autor
 
-Diego Fernandez - Software Engineer
+Diego Fernández - Software Engineer
